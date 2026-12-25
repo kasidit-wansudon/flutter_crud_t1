@@ -1,20 +1,27 @@
-<<<<<<< HEAD
 # flutter_crud_t1
-=======
-# crud_t1
 
-A new Flutter project.
+Study project from April 2024: create, read, update and delete posts with `flutter_bloc`.
+The list and the four buttons talk to the public practice API [JSONPlaceholder](https://jsonplaceholder.typicode.com).
+That API only answers as if it had saved something, so the list does not change after create, update or delete.
 
-## Getting Started
+Not maintained. Written with Flutter 3.7.7. Last checked in December 2026 with Flutter 3.47.5: analysis, test and web build pass.
+Android, iOS and desktop builds were not tried again.
 
-This project is a starting point for a Flutter application.
+## Run
 
-A few resources to get you started if this is your first Flutter project:
+```sh
+flutter pub get
+flutter run -d chrome
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Test
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> 7d6f866 (Crud Api Bloc)
+```sh
+flutter test
+```
+
+## Where to look
+
+- `lib/bloc/`: events, states and the HTTP calls
+- `lib/model/book_model.dart`: the JSON model
+- `lib/main.dart`: the page with the buttons
